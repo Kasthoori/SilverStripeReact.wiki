@@ -4,4 +4,6 @@ VirtualHost configurations done in seperate file httpd-vhosts.conf.
 
 ## Configure Homebrew httpd in Mac 
 
-Open up httpd.conf file resides in /usr/local/etc/httpd. 
+Open up httpd.conf file resides in /usr/local/etc/httpd. Uncomment following lines
+01. LoadModule vhost_alias_module lib/httpd/modules/mod_vhost_alias.so
+02. Include /usr/local/etc/httpd/extra/httpd-vhosts.conf
