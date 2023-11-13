@@ -52,3 +52,31 @@ create index.jsx file inside react folder and enter following code for testing p
 }
 Cool();
 `
+
+Before testing this it needs to create webpack.config.js file in root directory. 
+`
+const path = require('path');
+const webpack = require('webpack');
+
+module.exports = {
+    entry: [
+        '@babel/polyfill',
+        path.resolve(__dirname, 'themes/simple/javascript/react/index.jsx')
+    ],
+    output: {
+        filename: 'javascript/bundle.js',
+        path: path.resolve(__dirname, 'themes/simple')
+    },
+    mode: 'development',
+    module: {
+        rules: [
+            {
+                test: /\.jsx$/,
+                use: {
+                    loader: 'babel-loader'
+                }
+            }         
+        ]
+    }
+}
+`
