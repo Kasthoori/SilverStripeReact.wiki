@@ -27,3 +27,9 @@ As a last step add following lines to the /etc/hosts file
 ::1             localhost
 127.0.0.1       www.testone.com
 127.0.0.1       www.testtwo.com
+
+## Create SilverStripe Project
+
+To create SilverStripe project, navigate to /usr/local/var/www/silverstripe/testtwo and create project by following command
+
+composer create-project silverstripe/installer SilverStripeReact
