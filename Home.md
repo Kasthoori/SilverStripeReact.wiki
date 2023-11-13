@@ -9,6 +9,7 @@ Open up httpd.conf file resides in /usr/local/etc/httpd. Uncomment following lin
 02. Include /usr/local/etc/httpd/extra/httpd-vhosts.conf
 
 After navigating to the http-vhosts.conf file add following codes
+
 <VirtualHost *:80>
    DocumentRoot "/usr/local/var/www/silverstripe/testone"
    ServerName www.testone.com
