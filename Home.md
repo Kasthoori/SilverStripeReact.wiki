@@ -55,10 +55,10 @@ Cool();
 
 Before testing this it needs to create webpack.config.js file in root directory. 
 
-`const path = require('path');
-const webpack = require('webpack');
+`const path = require('path');`
+`const webpack = require('webpack');`
+`module.exports = {`
 
-module.exports = {
     entry: [
         '@babel/polyfill',
         path.resolve(__dirname, 'themes/simple/javascript/react/index.jsx')
