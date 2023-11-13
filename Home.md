@@ -84,3 +84,5 @@ module.exports = {
 `
 
 Finally need to add `build: 'webpack'` to the script section of package.json file
+
+Add following line to Page.ss file located inside template/Layout folder. 
