@@ -7,3 +7,14 @@ VirtualHost configurations done in seperate file httpd-vhosts.conf.
 Open up httpd.conf file resides in /usr/local/etc/httpd. Uncomment following lines
 01. LoadModule vhost_alias_module lib/httpd/modules/mod_vhost_alias.so
 02. Include /usr/local/etc/httpd/extra/httpd-vhosts.conf
+
+After navigating to the http-vhosts.conf file add following codes
+`<VirtualHost *:80>
+   DocumentRoot "/usr/local/var/www/silverstripe/testone"
+   ServerName www.testone.com
+</VirtualHost>
+
+<VirtualHost *:80>
+   DocumentRoot "/usr/local/var/www/silverstripe/testtwo/SilverStripeReact"
+   ServerName www.testtwo.com
+</VirtualHost>`
