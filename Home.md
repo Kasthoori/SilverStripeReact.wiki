@@ -55,9 +55,9 @@ Cool();
 
 Before testing this it needs to create webpack.config.js file in root directory. 
 
-`const path = require('path');`
-`const webpack = require('webpack');`
-`module.exports = {`
+`const path = require('path')
+const webpack = require('webpack');
+module.exports = {
 
     entry: [
         '@babel/polyfill',
