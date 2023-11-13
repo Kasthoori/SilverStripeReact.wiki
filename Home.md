@@ -80,3 +80,5 @@ module.exports = {
     }
 }
 `
+
+Finally need to add `build: 'webpack'` to the script section of package.json file
