@@ -41,3 +41,14 @@ First, to install npm issue following command
 After install package.json now install webpack and webpack-cli by issuing following command
 02. npm i --save-dev webpack webpack-cli
 03. npm i --save-dev babel-loader @babel/polyfill @babel/core
+
+After successfully installing webpack and babel, it needs to create entry point by issuing following command to create folder
+mkdir themes/simple/javascript/react
+
+create index.jsx file inside react folder and enter following code for testing purposes
+
+`const Cool = () => {
+   console.log('Cool');
+}
+Cool();
+`
