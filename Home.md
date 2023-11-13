@@ -19,3 +19,11 @@ After navigating to the http-vhosts.conf file add following codes
    DocumentRoot "/usr/local/var/www/silverstripe/testtwo/SilverStripeReact"
    ServerName www.testtwo.com
 </VirtualHost>
+
+As a last step add following lines to the /etc/hosts file
+
+127.0.0.1	localhost
+255.255.255.255	broadcasthost
+::1             localhost
+127.0.0.1       www.testone.com
+127.0.0.1       www.testtwo.com
