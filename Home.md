@@ -33,3 +33,8 @@ As a last step add following lines to the /etc/hosts file
 To create SilverStripe project, navigate to /usr/local/var/www/silverstripe/testtwo and create project by following command
 
 composer create-project silverstripe/installer SilverStripeReact
+
+## Integrate React with SilverStripe
+
+First, to install npm issue following command
+01. npm init -> This will generate package.json file
