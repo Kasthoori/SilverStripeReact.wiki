@@ -38,3 +38,5 @@ composer create-project silverstripe/installer SilverStripeReact
 
 First, to install npm issue following command
 01. npm init -> This will generate package.json file
+After install package.json now install webpack and webpack-cli by issuing following command
+02. npm i --save-dev webpack webpack-cli
