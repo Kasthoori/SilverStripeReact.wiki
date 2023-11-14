@@ -20,7 +20,7 @@ Add following method at the bottom of the file
 
 In index.jsx file need to create following function and result need to pass as props to Page.jsx
 
-` async function fetchViewableData(){
+```async function fetchViewableData(){
     try{
         const path = document.location.pathname === '/' ? `${document.location}home` : document.location;
         const response = await fetch(`${path}/fetchViewableData`, {
@@ -43,4 +43,4 @@ const root = createRoot(rootElement);
 
 root.render(
       <Page fetchViewableData={fetchViewableData} />
-  );
+  );```
