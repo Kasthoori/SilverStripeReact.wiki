@@ -15,6 +15,5 @@ Add following method at the bottom of the file
             $viewableData = [
                 'content' => $this->Content
             ];`
-
-            `return json_encode($viewableData);
+`  return json_encode($viewableData);
         }`
