@@ -9,7 +9,7 @@ Open up httpd.conf file resides in /usr/local/etc/httpd. Uncomment following lin
 02. Include /usr/local/etc/httpd/extra/httpd-vhosts.conf
 
 After navigating to the http-vhosts.conf file add following codes
-
+```
 <VirtualHost *:80>
    DocumentRoot "/usr/local/var/www/silverstripe/testone"
    ServerName www.testone.com
@@ -19,14 +19,16 @@ After navigating to the http-vhosts.conf file add following codes
    DocumentRoot "/usr/local/var/www/silverstripe/testtwo/SilverStripeReact"
    ServerName www.testtwo.com
 </VirtualHost>
+```
 
 As a last step add following lines to the /etc/hosts file
-
+```
 127.0.0.1	localhost
 255.255.255.255	broadcasthost
 ::1             localhost
 127.0.0.1       www.testone.com
 127.0.0.1       www.testtwo.com
+```
 
 ## Create SilverStripe Project
 
@@ -46,16 +48,16 @@ After successfully installing webpack and babel, it needs to create entry point 
 mkdir themes/simple/javascript/react
 
 create index.jsx file inside react folder and enter following code for testing purposes
-
-`const Cool = () => {
+```
+const Cool = () => {
    console.log('Cool');
 }
 Cool();
-`
+```
 
 Before testing this it needs to create webpack.config.js file in root directory. 
-
-`const path = require('path')
+```
+const path = require('path')
 
 const webpack = require('webpack')
 
@@ -81,7 +83,7 @@ module.exports = {
         ]
     }
 }
-`
+```
 
 Finally need to add `build: 'webpack'` to the script section of package.json file
 
@@ -89,13 +91,17 @@ Add following line to Page.ss file located inside template/Layout folder.
 
 In Page.ss file insert following line. Change the script to bundle. 
 
-`<% require themedJavascript('bundle') %>`
+```
+<% require themedJavascript('bundle') %>
+```
 
 In index.jsx create the callback function and log COOL 
 
-`const Cool = () => {
+```
+const Cool = () => {
     console.log("COOL");
-}`
+}
+```
 
 run `npm run watch`
 
@@ -107,11 +113,15 @@ then COOL display in console
 
 install babel preset
 
-`npm i --save-dev @babel/preset-env @babel/preset-react`
+```
+npm i --save-dev @babel/preset-env @babel/preset-react
+```
 
 Now create .babelrc in root directory
 
-`{ "preset": [ "@babel/preset-evn", "@babel/preset-react"]}`
+```
+{ "preset": [ "@babel/preset-evn", "@babel/preset-react"]}
+```
 
 Create components folder under themes/simple/javascript/react 
 
@@ -119,9 +129,11 @@ Create Page.jsx inside components
 
 Finally, in main Page.ss add following codes
 
-`<div class="inner typography line">
+```
+<div class="inner typography line">
 		<div id="react-entry"></div>
 		$Layout
-	</div>`
+	</div>
+```
 To avoid duplication remove $Layout and add $Title to show title of each page
 
