@@ -114,5 +114,6 @@ Now create .babelrc in root directory
 `{ "preset": [ "@babel/preset-evn", "@babel/preset-react"]}`
 
 Create components folder under themes/simple/javascript/react 
+Create Page.jsx inside components
 
 
