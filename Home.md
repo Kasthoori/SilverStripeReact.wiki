@@ -117,4 +117,11 @@ Create components folder under themes/simple/javascript/react
 
 Create Page.jsx inside components
 
+Finally, in main Page.ss add following codes
+
+`<div class="inner typography line">
+		<div id="react-entry"></div>
+		$Layout
+	</div>`
+
 
