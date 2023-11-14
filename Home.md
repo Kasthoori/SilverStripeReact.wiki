@@ -123,5 +123,5 @@ Finally, in main Page.ss add following codes
 		<div id="react-entry"></div>
 		$Layout
 	</div>`
-
+To avoid duplication remove $Layout and add $Title to show title of each page
 
