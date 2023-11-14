@@ -101,4 +101,8 @@ run `npm run watch`
 
 then COOL display in console
 
+### Installing React
+
+`npm i react react-dom`
+
 
