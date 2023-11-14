@@ -86,3 +86,14 @@ module.exports = {
 Finally need to add `build: 'webpack'` to the script section of package.json file
 
 Add following line to Page.ss file located inside template/Layout folder. 
+
+In Page.ss file insert following line. Change the script to bundle. 
+
+`<% require themedJavascript('bundle') %>`
+In index.jsx create the callback function and log COOL 
+
+`const Cool = () => {
+    console.log("COOL");
+}`
+
+
