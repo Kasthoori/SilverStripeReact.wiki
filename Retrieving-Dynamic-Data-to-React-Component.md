@@ -1,22 +1,22 @@
 To configure to display CMS content inside react pages, it needs to add following code changes in PageController.php file.
 
-`  private static $allowed_actions = [
+```  private static $allowed_actions = [
             'feedViewableData'
         ];`
 
-`  private static $url_handlers = [
+  private static $url_handlers = [
             'fetchViewableData'=> 'feedViewableData'
-        ];`
+        ];
 
 Add following method at the bottom of the file
 
-`  public function feedViewableData(HTTPRequest $request)
+```  public function feedViewableData(HTTPRequest $request)
         {
             $viewableData = [
                 'content' => $this->Content
-            ];`
-`  return json_encode($viewableData);
-        }`
+            ];
+      return json_encode($viewableData);
+     }
 
 In index.jsx file need to create following function and result need to pass as props to Page.jsx
 
