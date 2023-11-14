@@ -130,10 +130,10 @@ Create Page.jsx inside components
 Finally, in main Page.ss add following codes
 
 ```
-<div class="inner typography line">
+         <div class="inner typography line">
 		<div id="react-entry"></div>
 		$Layout
-	</div>
+         </div>
 ```
 To avoid duplication remove $Layout and add $Title to show title of each page
 
