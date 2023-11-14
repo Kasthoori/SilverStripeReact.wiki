@@ -6,7 +6,8 @@ To configure to display CMS content inside react pages, it needs to add followin
 
   private static $url_handlers = [
             'fetchViewableData'=> 'feedViewableData'
-        ];```
+        ];
+```
 
 Add following method at the bottom of the file
 
@@ -17,6 +18,7 @@ Add following method at the bottom of the file
             ];
       return json_encode($viewableData);
      }
+```
 
 In index.jsx file need to create following function and result need to pass as props to Page.jsx
 
@@ -44,3 +46,4 @@ const root = createRoot(rootElement);
 root.render(
       <Page fetchViewableData={fetchViewableData} />
   );
+```
