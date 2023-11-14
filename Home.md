@@ -97,4 +97,8 @@ In index.jsx create the callback function and log COOL
     console.log("COOL");
 }`
 
+run `npm run watch`
+
+then COOL display in console
+
 
