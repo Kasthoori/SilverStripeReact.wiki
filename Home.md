@@ -105,4 +105,8 @@ then COOL display in console
 
 `npm i react react-dom`
 
+install babel preset
+
+`npm i --save-dev @babel/preset-env @babel/preset-react`
+
 
