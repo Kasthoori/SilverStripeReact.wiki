@@ -109,4 +109,8 @@ install babel preset
 
 `npm i --save-dev @babel/preset-env @babel/preset-react`
 
+Now create .babelrc in root directory
+
+`{ "preset": [ "@babel/preset-evn", "@babel/preset-react"]}`
+
 
