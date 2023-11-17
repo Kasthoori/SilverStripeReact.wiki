@@ -92,7 +92,8 @@ After successfully creating above files, now needs to run <<<localhost>>>/dev/bu
 After changing PageController, it needs change Page.jsx file as follows
 
 
-```import React, { useEffect, useState } from "react";
+```
+import React, { useEffect, useState } from "react";
 
 const Page = (props) => {
 
