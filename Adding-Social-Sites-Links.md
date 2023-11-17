@@ -74,4 +74,4 @@ $validator = PasswordValidator::create();
 Member::set_password_validator($validator);
 SiteConfig::add_extension(SiteConfigExtension::class);
 ```
-After successfully creating above files, now needs to run <<localhost>>/dev/build to create database tables. 
+After successfully creating above files, now needs to run <<<localhost>>>/dev/build to create database tables. 
