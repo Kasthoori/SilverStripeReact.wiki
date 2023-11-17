@@ -74,14 +74,14 @@ $validator = PasswordValidator::create();
 Member::set_password_validator($validator);
 SiteConfig::add_extension(SiteConfigExtension::class);
 ```
-After successfully creating above files, now needs to run <<<localhost>>>/dev/build to create database tables. Next step is to display data in webpage changing code in PageController.php file. Alter feedViewableData() method by adding code change.
+After **successfully** creating above files, now needs to run <<<localhost>>>/dev/build to create database tables. Next step is to display data in webpage changing code in PageController.php file. Alter feedViewableData() method by adding code change.
 
 ```
         public function feedViewableData(HTTPRequest $request)
         {
             $viewableData = [
                 'content' => $this->Content,
-                __'SiteConfig_SocialLinks' => $this->SiteConfig->SocialLinks()->toNestedArray()__ 
+                'SiteConfig_SocialLinks' => $this->SiteConfig->SocialLinks()->toNestedArray()
        
             ];
 
