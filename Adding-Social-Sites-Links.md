@@ -32,7 +32,7 @@ class SocialLink extends DataObject{
     }
 }
 ```
-After creating above .php file now need to write another .php file called SiteConfigExtention.php and include following codes. 
+After creating above .php file now need to write another .php file called SiteConfigExtention.php and include following codes. This file should be in same folder.
 
 ```
 <?php
