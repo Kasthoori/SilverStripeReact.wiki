@@ -1,4 +1,4 @@
-To create social links, create folder /app/SocialConfig. Now create a file SocialLink.php. 
+To create social links, create folder /app/SiteConfig. Now create a file SocialLink.php. 
 
 ```
 <?php
@@ -29,6 +29,34 @@ class SocialLink extends DataObject{
             TextField::create('Icon')
                 ->setAttribute('placeholder','example: facebook')
         );
+    }
+}
+```
+After creating above .php file now need to write another .php file called SiteConfigExtention.php and include following codes. 
+
+```
+<?php
+use SilverStripe\ORM\DataExtension;
+use SilverStripe\Assets\Image;
+use SilverStripe\Forms\FieldList;
+use SilverStripe\AssetAdmin\Forms\UploadField;
+use SilverStripe\Forms\TextField;
+use SilverStripe\Forms\GridField\GridField;
+use SilverStripe\Forms\GridField\GridFieldConfig_RecordEditor;
+
+class SiteConfigExtension extends DataExtension {
+    private static $has_many = [
+        'SocialLinks' => SocialLink::class
+    ];
+
+    public function updateCMSFields(FieldList $fields) 
+    {
+        $fields->addFieldToTab('Root.Social', GridField::create(
+            'SocialLinks',
+            'Social Links',
+            $this->owner->SocialLinks(),
+            GridFieldConfig_RecordEditor::create()
+        ));
     }
 }
 ```
