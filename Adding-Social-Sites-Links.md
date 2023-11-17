@@ -1,0 +1,1 @@
+To create social links, create folder /app/SocialConfig. Now create a file SocialLink.php. 
