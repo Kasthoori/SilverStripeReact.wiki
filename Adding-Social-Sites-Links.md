@@ -81,7 +81,9 @@ After successfully creating above files, now needs to run <<<localhost>>>/dev/bu
         {
             $viewableData = [
                 'content' => $this->Content,
-               **'SiteConfig_SocialLinks' => $this->SiteConfig->SocialLinks()->toNestedArray()**
+               **
+                 'SiteConfig_SocialLinks' => $this->SiteConfig->SocialLinks()->toNestedArray()
+               **
             ];
 
             return json_encode($viewableData);
